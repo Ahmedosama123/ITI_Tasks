@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Live_Task_1">/home/ahmed-osama/QT_Tasks/Live_Task_1/build/Desktop_Qt_6_12_1_Debug/Live_Task_1</file>
+
+  </qresource>
+</RCC>

@@ -1,0 +1,7 @@
+module Task_2_IOT_dashboard
+export 254.254
+typeinfo appTask_2_IOT_dashboard.qmltypes
+prefer :/qt/qml/Task_2_IOT_dashboard/
+Main 254.0 Main.qml
+depends QtQuick
+
